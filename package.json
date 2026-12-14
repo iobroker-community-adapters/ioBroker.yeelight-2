@@ -29,7 +29,7 @@
     "cli": "^1.0.1",
     "debug": "^4.4.3",
     "joi": "^17.13.8",
-    "node-ssdp": "^4.0.1",
+    "node-ssdp": "^6.0.0",
     "yeelight2": "^1.3.9"
   },
   "devDependencies": {
